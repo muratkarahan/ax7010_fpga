@@ -1,0 +1,16 @@
+Fitter Status : Successful - Wed Apr 22 22:28:20 2015
+Quartus II 64-Bit Version : 11.0 Build 208 07/03/2011 SP 1 SJ Full Version
+Revision Name : ADDA
+Top-level Entity Name : ADDA
+Family : Cyclone IV E
+Device : EP4CE6F17C8
+Timing Models : Final
+Total logic elements : 1,040 / 6,272 ( 17 % )
+    Total combinational functions : 675 / 6,272 ( 11 % )
+    Dedicated logic registers : 827 / 6,272 ( 13 % )
+Total registers : 827
+Total pins : 19 / 180 ( 11 % )
+Total virtual pins : 0
+Total memory bits : 45,056 / 276,480 ( 16 % )
+Embedded Multiplier 9-bit elements : 0 / 30 ( 0 % )
+Total PLLs : 0 / 2 ( 0 % )
